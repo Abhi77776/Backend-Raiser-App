@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (match at any depth)
+.env
+.env.*
+*.env
+!.env.example
+venv/
+.venv/
+env/
+ENV/
+
+# Django
+local_settings.py
+settings_local.py
+
+# SQLite database
+db.sqlite3
+
+# Media and static (runtime/build artifacts)
+media/
+staticfiles/
+# If you build static locally and want to ignore it, uncomment:
+# static/
+
+# Logs
+*.log
+logs/
+pip-log.txt
+
+# Test/coverage
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+.sass-cache/
+*.sqlite3
